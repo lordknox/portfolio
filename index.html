@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maalav's Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Maalav Patadiya</h1>
+            <p>Passionate Developer | Creative Designer | Lifelong Learner</p>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <section id="about" class="about">
+            <h2>About Me</h2>
+            <article>
+                <p>Hello! I'm <mark><strong>Maalav Patadiya</strong></mark>, a <abbr title="Bachelor of Technology">B.Tech</abbr> student focused on <em>web development</em> and <em>machine learning</em>. I enjoy using <code>React.js</code>, <code>Python</code>, and <code>Figma</code> to build digital solutions.</p>
+                <p><blockquote>"Any fool can write code that a computer can understand. Good programmers write code that humans can understand."</blockquote> <cite>– Maalav Patadiya</cite></p>
+                <aside>
+                    <p>Fun fact: I can learn any technology in 2 hours!</p>
+                </aside>
+            </article>
+        </section>
+
+        <section id="skills" class="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML5 <br><progress value="90" max="100"></progress></li>
+                <li>CSS3 <br><progress value="85" max="100"></progress></li>
+                <li>JavaScript <br><progress value="80" max="100"></progress></li>
+                <li>React.js <br><progress value="75" max="100"></progress></li>
+                <li>Python <br><progress value="85" max="100"></progress></li>
+                <li>SQL <br><progress value="70" max="100"></progress></li>
+            </ul>
+
+            <h3>Technologies Used</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Technology</th>
+                        <th>Proficiency</th>
+                        <th>Experience (years)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML/CSS</td>
+                        <td><meter value="0.9">90%</meter></td>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                        <td><meter value="0.8">80%</meter></td>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <td>Python</td>
+                        <td><meter value="0.85">85%</meter></td>
+                        <td>2.5</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Updated Portfolio / Projects Section -->
+        <section id="portfolio" class="portfolio" style="padding:50px 20px; background:#f5f5f5;">
+            <h2 style="text-align:center; margin-bottom:40px; color:#333; font-family:Arial, sans-serif;">My Projects</h2>
+            <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:30px;">
+
+                <!-- Multiplication Table -->
+                <div style="background:#fff; border-radius:10px; box-shadow:0 4px 15px rgba(0,0,0,0.1); width:320px; padding:20px; text-align:center;">
+                    <h3 style="color:#4CAF50;">Multiplication Table</h3>
+                    <p>Generate multiplication tables for any number dynamically.</p>
+                    <div style="margin-top:15px; text-align:left;">
+                        <label for="mt-number">Enter a number:</label>
+                        <input type="number" id="mt-number" style="width:100%; padding:5px; margin:5px 0;">
+                        <button onclick="generateTable()" style="padding:6px 12px; background:#4CAF50; color:#fff; border:none; border-radius:5px; cursor:pointer;">Generate</button>
+                        <div id="mt-result" style="margin-top:10px; padding:10px; border:1px solid #ccc; border-radius:5px;"></div>
+                    </div>
+                </div>
+
+                <!-- SI Calculator -->
+                <div style="background:#fff; border-radius:10px; box-shadow:0 4px 15px rgba(0,0,0,0.1); width:320px; padding:20px; text-align:center;">
+                    <h3 style="color:#2196F3;">SI Calculator</h3>
+                    <p>Calculate simple interest and total amount instantly.</p>
+                    <div style="margin-top:15px; text-align:left;">
+                        <label for="si-principal">Principal Amount</label>
+                        <input type="number" id="si-principal" placeholder="Enter principal" style="width:100%; padding:5px; margin:5px 0;">
+                        <label for="si-rate">Rate of Interest (%)</label>
+                        <input type="number" id="si-rate" placeholder="Enter rate" style="width:100%; padding:5px; margin:5px 0;">
+                        <label for="si-time">Time (years)</label>
+                        <input type="number" id="si-time" placeholder="Enter time" style="width:100%; padding:5px; margin:5px 0;">
+                        <button onclick="calculateSI()" style="padding:6px 12px; background:#2196F3; color:#fff; border:none; border-radius:5px; cursor:pointer;">Calculate</button>
+                        <div id="si-result" style="margin-top:10px; padding:10px; border:1px solid #ccc; border-radius:5px;"></div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>More About Me</h2>
+            <details>
+                <summary>What are your hobbies?</summary>
+                <p>Reading sci-fi 📖, hiking ⛰️, and open-source contributions 💻.</p>
+            </details>
+            <details>
+                <summary>Favorite quote?</summary>
+                <p><blockquote>"Programs must be written for people to read, and only incidentally for machines to execute."</blockquote> <cite>– Harold Abelson</cite></p>
+            </details>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2>Contact Me</h2>
+            <p>Feel free to reach out! I'm open to freelance, internships, or just a friendly chat.</p>
+            <ul>
+                <li>Email: <a href="mailto: patadiya.maalav@gmail.com">patadiya.maalav@example.com</a></li>
+                <li>LinkedIn: <a href="https://linkedin.com/in/maalavpatadiya" target="_blank">linkedin.com/in/maalavpatadiya</a></li>
+                <li>GitHub: <a href="https://github.com/lordknox" target="_blank">github.com/lordknox</a></li>
+            </ul>
+
+            <h3>Send a Message</h3>
+            <form action="#" method="POST">
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="4" required></textarea><br><br>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <footer>
+            <p>&copy; <time datetime="2025">2025</time> Maalav Patadiya. All rights reserved.</p>
+        </footer>
+    </main>
+
+    <script>
+        // Multiplication Table
+        function generateTable() {
+            var num = document.getElementById("mt-number").value;
+            var result = "";
+            if(num === "") {
+                result = "Please enter a number.";
+            } else {
+                for (var i = 1; i <= 10; i++) {
+                    result += `${num} × ${i} = ${num * i}<br>`;
+                }
+            }
+            document.getElementById("mt-result").innerHTML = result;
+        }
+
+        // SI Calculator
+        function calculateSI() {
+            let p = document.getElementById('si-principal').value;
+            let r = document.getElementById('si-rate').value;
+            let t = document.getElementById('si-time').value;
+
+            if(p === "" || r === "" || t === ""){
+                document.getElementById("si-result").innerHTML = "Please fill all the fields.";
+                return;
+            }
+
+            let si = (p*r*t)/100;
+            let total = parseFloat(p) + si;
+            document.getElementById("si-result").innerHTML = 
+              `<b>Simple Interest: </b>₹${si.toFixed(2)}<br>
+               <b>Total Amount:</b> ₹${total.toFixed(2)}`;
+        }
+    </script>
+</body>
+</html>
